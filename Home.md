@@ -37,25 +37,25 @@ TicTacToe/
 
 - **src/main/java/com/hackathon/**: Diretório principal onde o código-fonte do jogo está localizado.
 
-  - **[Main.java](https://github.com/seu-usuario/TicTacToe/wiki/Classes-e-métodos#classe-main)**: Classe principal do projeto, responsável por iniciar a aplicação e configurar o ambiente do jogo.
+  - **[Main.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-main)**: Classe principal do projeto, responsável por iniciar a aplicação e configurar o ambiente do jogo.
 
   - **game/**: Pacote responsável pela lógica central do jogo.
 
-    - **[TicTacToeGame.java](https://github.com/seu-usuario/TicTacToe/wiki/Classes-e-métodos#classe-tictactoegame)**: Classe que gerencia o fluxo do jogo, incluindo a interação entre os jogadores, a verificação de vitórias e a continuidade do jogo.
+    - **[TicTacToeGame.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-tictactoegame)**: Classe que gerencia o fluxo do jogo, incluindo a interação entre os jogadores, a verificação de vitórias e a continuidade do jogo.
     
-    - **[Board.java](https://github.com/seu-usuario/TicTacToe/wiki/Classes-e-métodos#classe-board)**: Representa o tabuleiro do jogo, com métodos para inicializar e atualizar o estado das células do tabuleiro.
+    - **[Board.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-board)**: Representa o tabuleiro do jogo, com métodos para inicializar e atualizar o estado das células do tabuleiro.
 
-    - **[MoveValidator.java](https://github.com/seu-usuario/TicTacToe/wiki/Classes-e-métodos#classe-movevalidator)**: Responsável por validar as jogadas dos jogadores, garantindo que elas estejam dentro das regras do jogo, como a verificação de vitória e empate.
+    - **[MoveValidator.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-movevalidator)**: Responsável por validar as jogadas dos jogadores, garantindo que elas estejam dentro das regras do jogo, como a verificação de vitória e empate.
 
   - **ui/**: Pacote que contém as classes responsáveis pela interface do usuário.
 
-    - **[ConsoleUI.java](https://github.com/seu-usuario/TicTacToe/wiki/Classes-e-métodos#classe-consoleui)**: Classe que gerencia a interação do usuário com o jogo através do console, permitindo que o jogador escolha as posições para suas jogadas.
+    - **[ConsoleUI.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-consoleui)**: Classe que gerencia a interação do usuário com o jogo através do console, permitindo que o jogador escolha as posições para suas jogadas.
 
-    - **[Display.java](https://github.com/seu-usuario/TicTacToe/wiki/Classes-e-métodos#classe-display)**: Classe responsável pela exibição de mensagens no console, incluindo a visualização do tabuleiro e informações sobre o andamento do jogo.
+    - **[Display.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-display)**: Classe responsável pela exibição de mensagens no console, incluindo a visualização do tabuleiro e informações sobre o andamento do jogo.
 
   - **config/**: Pacote de configuração do jogo.
 
-    - **[GameConfig.java](https://github.com/seu-usuario/TicTacToe/wiki/Classes-e-métodos#classe-gameconfig)**: Contém configurações do jogo, como a geração de valores aleatórios, como determinar quem começa jogando.
+    - **[GameConfig.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-gameconfig)**: Contém configurações do jogo, como a geração de valores aleatórios, como determinar quem começa jogando.
 
 - **target/**: Diretório gerado após a compilação do projeto, contendo os arquivos de build e artefatos resultantes da construção do projeto.
 
