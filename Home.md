@@ -57,8 +57,6 @@ TicTacToe/
 
     - **[GameConfig.java](https://github.com/Jorgeluisreis/TicTacToe/wiki/Classes-e-m%C3%A9todos#classe-gameconfig)**: Contém configurações do jogo, como a geração de valores aleatórios, como determinar quem começa jogando.
 
-- **target/**: Diretório gerado após a compilação do projeto, contendo os arquivos de build e artefatos resultantes da construção do projeto.
-
 - **.gitignore**: Arquivo que lista arquivos e diretórios que devem ser ignorados pelo Git durante o controle de versão.
 
 - **pom.xml**: Arquivo de configuração do Maven, responsável por definir as dependências, plugins e configurações do build do projeto.
