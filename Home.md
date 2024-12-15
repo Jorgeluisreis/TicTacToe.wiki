@@ -7,6 +7,29 @@ A estrutura do projeto **TicTacToe** é organizada da seguinte maneira:
 ## Estrutura de Diretórios
 
 ```plaintext
+TicTacToe/
+├── lib/                      # Bibliotecas externas
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── hackathon/
+│   │   │           ├── Main.java                # Classe principal
+│   │   │           ├── game/                   # Pacote para lógica do jogo
+│   │   │           │   ├── TicTacToeGame.java  # Classe central do jogo
+│   │   │           │   ├── Board.java          # Classe para o tabuleiro
+│   │   │           │   └── MoveValidator.java  # Classe para validar jogadas
+│   │   │           ├── ui/                     # Pacote para interface do usuário
+│   │   │           │   ├── ConsoleUI.java      # Classe para interações no console
+│   │   │           │   └── Display.java        # Classe para exibir mensagens e tabuleiro
+│   │   │           └── config/                 # Pacote para configuração
+│   │   │               └── GameConfig.java     # Classe para configuração de jogo
+├── target/                  # Gerado após build
+├── .gitignore               # Arquivos e diretórios ignorados pelo Git
+├── pom.xml                  # Arquivo de configuração Maven
+├── README.md                # Documentação inicial do projeto
+└── LICENSE                  # Licença do projeto
+```
 
 ## Descrição dos Diretórios e Arquivos
 
