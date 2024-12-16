@@ -292,7 +292,7 @@ A classe `MoveValidator` é responsável por validar os movimentos feitos tanto 
 - **Descrição**: Verifica se a diagonal secundária (da parte superior direita para a inferior esquerda) está ocupada inteiramente pelo jogador.
 - **Parâmetros**:
   - `tabuleiro`: Matriz que representa o estado do tabuleiro.
-  - `caractereJogador`: Caractere que representa o jogador ('X' ou 'O').
+  - `caractereJogador`: Caractere que representa o jogador (X, O, 0, U ou C).
 - **Função**: Retorna `true` se a diagonal secundária for completamente ocupada pelo jogador.
 
 #### `obterJogadaUsuario(Scanner teclado, char[][] tabuleiro, char caractereUsuario)`
@@ -322,7 +322,7 @@ A classe `Board` é responsável por representar o tabuleiro do jogo da velha, a
 ### Atributos da Classe
 
 - **tamanhoTabuleiro**: Representa o tamanho do tabuleiro, ou seja, o número de linhas e colunas (um tabuleiro 3x3 teria `tamanhoTabuleiro` igual a 3).
-- **tabuleiro**: Matriz que armazena o estado atual do tabuleiro, com cada célula representando uma posição. As posições podem conter os caracteres 'X', 'O' ou ' ' (vazio).
+- **tabuleiro**: Matriz que armazena o estado atual do tabuleiro, com cada célula representando uma posição. As posições podem conter os caracteres X, O, 0, U ou C ou ' ' (vazio).
 
 ### Métodos da Classe
 
@@ -338,7 +338,7 @@ A classe `Board` é responsável por representar o tabuleiro do jogo da velha, a
 
 #### `getTabuleiro()`
 - **Descrição**: Retorna o estado atual do tabuleiro.
-- **Função**: Retorna a matriz `tabuleiro` que contém os valores das células (pode ser 'X', 'O' ou ' ').
+- **Função**: Retorna a matriz `tabuleiro` que contém os valores das células (pode ser X, O, 0, U, C ou ' ').
 
 #### `setTabuleiro(char[][] tabuleiro)`
 - **Descrição**: Define um novo estado para o tabuleiro.
@@ -355,11 +355,11 @@ A classe `Board` é responsável por representar o tabuleiro do jogo da velha, a
 - **Parâmetros**:
   - `tabuleiro`: Matriz que representa o estado atual do tabuleiro.
   - `jogada`: Array com as coordenadas da jogada a ser feita (linha e coluna).
-  - `caractereJogador`: O caractere do jogador ('X' ou 'O') que fez a jogada.
+  - `caractereJogador`: O caractere do jogador (X, O, 0, U ou C) que fez a jogada.
 - **Função**: Atualiza o tabuleiro com a jogada do jogador e retorna a matriz do tabuleiro atualizada.
 
 ### Detalhes Técnicos
-- **Matriz `tabuleiro`**: A matriz bidimensional é usada para representar o estado do tabuleiro. Cada elemento pode conter um caractere que indica se a posição está ocupada por 'X', 'O' ou se está vazia (' ').
+- **Matriz `tabuleiro`**: A matriz bidimensional é usada para representar o estado do tabuleiro. Cada elemento pode conter um caractere que indica se a posição está ocupada pelo caractere ou se está vazia (' ').
 
 ---
 
