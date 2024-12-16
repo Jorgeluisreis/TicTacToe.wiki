@@ -24,7 +24,6 @@ TicTacToe/
 │   │   │           │   └── Display.java        # Classe para exibir mensagens e tabuleiro
 │   │   │           └── config/                 # Pacote para configuração
 │   │   │               └── GameConfig.java     # Classe para configuração de jogo
-├── target/                  # Gerado após build
 ├── .gitignore               # Arquivos e diretórios ignorados pelo Git
 ├── pom.xml                  # Arquivo de configuração Maven
 ├── README.md                # Documentação inicial do projeto
